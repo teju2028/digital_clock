@@ -12,7 +12,7 @@ def time():
     label.after(1000, time)  # Update every 1 second
 
 # Create a label for the clock
-label = tk.Label(root, font=('calibri', 40, 'bold'), background='black', foreground='cyan')
+label = tk.Label(root, font=('calibri', 40, 'bold'), background='blue', foreground='cyan')
 label.pack(anchor='center')
 
 time()  # Call the time function
